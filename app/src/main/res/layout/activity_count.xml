@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFEB3B">
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:id="@+id/button3"
+        android:background="#673AB7"
+        android:backgroundTint="#FFEB3B"
+        android:text="Toast"
+        android:textColorLink="#673AB7"
+        app:cornerRadius="0dp" />
+
+    <TextView
+        android:id="@+id/textView1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:fontFamily="monospace"
+        android:gravity="center"
+        android:maxLines="100"
+        android:text="0"
+        android:textAlignment="center"
+        android:textColor="@android:color/holo_purple"
+        android:textColorLink="#0078FF"
+        android:textSize="250dp"
+        app:autoSizeTextType="uniform"
+        app:autoSizeMinTextSize="50sp"
+        app:autoSizeMaxTextSize="250sp"
+        app:autoSizeStepGranularity="2sp"/>
+
+    <Button
+        android:id="@+id/button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#673AB7"
+        android:backgroundTint="#FFEB3B"
+        android:textColorLink="#673AB7"
+        android:layout_marginBottom="90dp"
+        android:text="count"
+        app:cornerRadius="0dp"/>
+
+    <Button
+        android:id="@+id/buttonK"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="80dp"
+        android:layout_marginRight="80dp"
+        android:text="Keluar"/>
+
+
+
+</LinearLayout>
